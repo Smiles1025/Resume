@@ -1,4 +1,4 @@
-# Cover Letter — Mid-Level MSSQL Developer / DBA
+
 
 **Karla J Smith**
 
